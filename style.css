@@ -1,0 +1,123 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+body {
+  background: linear-gradient(135deg, #181818, #0d0d0d);
+}
+
+.container{
+  position: relative;
+  width: 100%;
+  overflow-x: auto;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: neonPulse 10s infinite;
+  border-radius: 120px;
+  box-shadow: 0 0 20px rgba(200,200,200,0.2);
+}
+.track{
+  display: flex;
+  width: 100%;
+  height: auto;
+  gap: 0px;
+  animation: scroll 35s linear infinite;
+}
+
+.track img {
+  display: block;
+  transition: transform 0.5s ease;
+  height: 300px;
+  width: 300px;
+  opacity: 0.75;
+  brightness: 5%;
+}
+.track img:hover{
+  transform: scale(1.1);
+}
+.track img:active{
+  transform: scale(0.9);
+}
+
+
+h1 {
+  position: absolute;
+  top: 15%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin-top: 3%;
+  font-family: "Impact", sans-serif;
+  letter-spacing: 0.01px;
+  color: #e1d5c1;
+  font-size:70px;
+  font-weight: 1000;
+  text-align: center;
+  text-shadow: 0 0 8px #000000;
+  pointer-events: none;
+  opacity: 1;
+  z-index: 10;
+}
+
+@keyframes scroll {
+  0%{
+    transform: translateX(0);
+  }
+  100%{
+    transform: translateX(-5400px);
+  }
+}
+
+img {
+  display: block;
+  margin: auto;
+  width: 300;
+  height: 300;
+}
+
+.mycontainer{
+  display: flex;
+  width: 100%;
+  height: auto;
+}
+
+.mycontainer div {
+  flex: 1;
+  display: flex;
+  margin-top: 5%;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 2rem;
+  font-family: "Monsterrat", sans-serif;
+}
+
+p{
+  color: #e1d5c1;
+  text-align: center;
+  font-size: 30px;
+  font-family: "Poppins", serif;
+  font-weight: 100;
+}
+
+a{
+  color: #e1d5c1;
+  font-size: 40px;
+  text-decoration: none;
+}
+
+a:hover{
+  transform: scale(0.9);
+}
+
+@keyframes neonPulse {
+  0%, 100% {
+    box-shadow: 0 0 10px #292929,
+                0 0 15px #474747,
+                0 0 20px #757575;
+  }
+  50% {
+    box-shadow: 0 0 15px #808080,
+                0 0 20px #7a7a7a,
+                0 0 30px #6e6e6e;
+  }
+}
